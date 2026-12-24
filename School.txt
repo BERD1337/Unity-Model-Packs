@@ -1,0 +1,68 @@
+Assets/school/props/a door.fbx
+Assets/school/props/a door1.fbx
+Assets/school/props/a laptop.fbx
+Assets/school/props/board.fbx
+Assets/school/props/board1.fbx
+Assets/school/props/board2.fbx
+Assets/school/props/board2_1.fbx
+Assets/school/props/board2_2.fbx
+Assets/school/props/book.fbx
+Assets/school/props/book1.fbx
+Assets/school/props/book10.fbx
+Assets/school/props/book11.fbx
+Assets/school/props/book12.fbx
+Assets/school/props/book13.fbx
+Assets/school/props/book14.fbx
+Assets/school/props/book15.fbx
+Assets/school/props/book16.fbx
+Assets/school/props/book2.fbx
+Assets/school/props/book3.fbx
+Assets/school/props/book4.fbx
+Assets/school/props/book5.fbx
+Assets/school/props/book6.fbx
+Assets/school/props/book7.fbx
+Assets/school/props/book8.fbx
+Assets/school/props/book9.fbx
+Assets/school/props/bus.fbx
+Assets/school/props/button.fbx
+Assets/school/props/chair.fbx
+Assets/school/props/chair1.fbx
+Assets/school/props/computer.fbx
+Assets/school/props/computer1.fbx
+Assets/school/props/computer2.fbx
+Assets/school/props/computer3.fbx
+Assets/school/props/fire.fbx
+Assets/school/props/fire1.fbx
+Assets/school/props/jalousie.fbx
+Assets/school/props/locker.fbx
+Assets/school/props/locker1.fbx
+Assets/school/props/locker2.fbx
+Assets/school/props/locker_1.fbx
+Assets/school/props/locker_2.fbx
+Assets/school/props/locker_3.fbx
+Assets/school/props/locker_4.fbx
+Assets/school/props/locker_5.fbx
+Assets/school/props/projector.fbx
+Assets/school/props/rack.fbx
+Assets/school/props/rack1.fbx
+Assets/school/props/sheet.fbx
+Assets/school/props/sheet1.fbx
+Assets/school/props/sheet2.fbx
+Assets/school/props/sheet3.fbx
+Assets/school/props/sheet4.fbx
+Assets/school/props/showcase.fbx
+Assets/school/props/speaker.fbx
+Assets/school/props/table1.fbx
+Assets/school/props/table2.fbx
+Assets/school/props/table3.fbx
+Assets/school/props/tray.fbx
+Assets/school/props/wall.fbx
+Assets/school/props/wall001.fbx
+Assets/school/props/wall2.fbx
+Assets/school/props/wall4 (1).fbx
+Assets/school/props/wall4 (2).fbx
+Assets/school/props/wall4.fbx
+Assets/school/road/doroga — krest.fbx
+Assets/school/road/doroga.fbx
+Assets/school/road/floor.fbx
+Assets/school/road/floor1.fbx

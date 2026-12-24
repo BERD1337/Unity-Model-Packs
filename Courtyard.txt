@@ -1,0 +1,5 @@
+Assets/PodezdPack/Models/Podezd.fbx
+Assets/PodezdPack/Shop/Boombox/Boombox.fbx
+Assets/PodezdPack/Shop/Granny/Granny.glb
+Assets/PodezdPack/Shop/Kiosk/Kiosk.obj
+Assets/PodezdPack/Shop/Vaz/Vaz2107.gltf
